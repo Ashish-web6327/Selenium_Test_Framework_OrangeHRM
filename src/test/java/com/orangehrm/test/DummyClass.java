@@ -17,7 +17,7 @@ public class DummyClass extends BaseClass{
 		
 		System.out.println("Test Passed=Title is Matching");
 		//ExtentManager.logSkip("This case is skipped");
-		throw new SkipException("Skipping the test as part of testing");
+		//throw new SkipException("Skipping the test as part of testing");
 		
 	}
 
