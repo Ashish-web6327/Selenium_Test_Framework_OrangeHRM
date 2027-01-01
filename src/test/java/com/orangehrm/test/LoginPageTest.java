@@ -50,7 +50,7 @@ public class LoginPageTest extends BaseClass{
 		System.out.println("Rinning testMethod 2 on thread: "+Thread.currentThread().getId());
 		ExtentManager.logStep("Navigated to Login Page entering username and password");
 		loginPage.login(username, password);
-		String expectedErrorMessage="Invalid credentials1";
+		String expectedErrorMessage="Invalid credentials12";
 		
 		Assert.assertTrue(loginPage.verifyErrorMessage(expectedErrorMessage),"Test Failed  Invalid error message");
 		ExtentManager.logStep("Valididation successful" );
