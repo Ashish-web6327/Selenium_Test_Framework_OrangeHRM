@@ -10,6 +10,7 @@ public class DummyClass extends BaseClass{
 	@Test
 	public void dummyTest()
 	{
+		//test checkin
 		//ExtentManager.startTest("Start dummy test 1"); This has been implemented in test listeners
 		String title= getDriver().getTitle();
 		ExtentManager.logStep("Verifying the title");
